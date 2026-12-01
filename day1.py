@@ -13,5 +13,5 @@ for id in ids:
     counts[id] += 1
 
 counts = sorted(counts.items(), key=lambda item: item[1])
-product = int(counts[-1][0]) * int(counts[-2][0]) * int(counts[-3][0])
+product = int(counts[0][0]) * int(counts[1][0]) * int(counts[2][0])
 print(product)
