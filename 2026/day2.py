@@ -4,9 +4,9 @@ def OpenFile():
 
 pattern = {"r":1, "o":2, "y":3, "g":4, "b":5, "v":6}
 program = OpenFile()
-sorter = list('roygbv')
-program = sorted(program, key=sorter.index)
-#print(program)
+sorter = list('rvbgyo')
+program = sorted(program, key=lambda waypoint: sorter.index(waypoint))
+print(program)
 
 current_pos = "r"
 total_distance = 0
