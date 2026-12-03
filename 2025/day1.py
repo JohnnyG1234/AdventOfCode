@@ -19,11 +19,16 @@ for i in pattern:
     div = abs(int(current_num / 100))
     current_num = current_num % 100
     
-    print(div)
     password += div
         
 
     if current_num == 0:
         password += 1
+    
+    print("--------------------------------------------------")
+    print(f"current_num = {current_num}")
+    print(f"password = {password}")
+    print(f"div = {div}")
+    print("--------------------------------------------------")
 
 print(password)
