@@ -16,8 +16,13 @@ for i in pattern:
     else:
         current_num += int(i[1:])
     
+    div = abs(int(current_num / 100))
     current_num = current_num % 100
     
+    print(div)
+    password += div
+        
+
     if current_num == 0:
         password += 1
 
