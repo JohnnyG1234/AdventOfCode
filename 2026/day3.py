@@ -7,4 +7,17 @@ map = OpenFile("day3data.txt")
 
 for i in range(len(map)):
     for j in range(len(map[0])):
-        print(map[i][j])
+        if map[i][j] == "#":
+            counter = 1
+            found = false
+            for k in range(j, len(map[j])):
+                if map[i][k] != "#":
+                    counter += 1
+                else:
+                    found = true
+                    break
+            if found:
+                print("check down?")
+
+
+#same row or same column
